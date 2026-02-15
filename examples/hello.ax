@@ -1,0 +1,6 @@
+-- Axiom: Hello World
+-- The simplest Axiom program: a function that returns an integer.
+-- When compiled and run, the process exits with code 42.
+
+fn main -> Int where
+  main = 42

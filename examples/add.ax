@@ -1,0 +1,5 @@
+fn add (a : Int) (b : Int) -> Int where
+  add a b = a + b
+
+fn main -> Int where
+  main = add 30 12

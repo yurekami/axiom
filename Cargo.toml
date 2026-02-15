@@ -1,0 +1,30 @@
+[package]
+name = "axiom"
+version = "0.1.0"
+edition = "2024"
+description = "Axiom: Universal Agent Communication Language"
+license = "MIT"
+
+[dependencies]
+# Code generation
+cranelift-codegen = "0.116"
+cranelift-frontend = "0.116"
+cranelift-module = "0.116"
+cranelift-object = "0.116"
+cranelift-native = "0.116"
+target-lexicon = "0.13"
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Error reporting
+ariadne = "0.5"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
+lto = true

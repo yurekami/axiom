@@ -1,0 +1,13 @@
+-- Axiom: Custom Types
+-- Algebraic data types with pattern matching.
+
+type Bool where
+  True : Bool
+  False : Bool
+
+fn not (b : Bool) -> Bool where
+  not True = False
+  not False = True
+
+fn main -> Int where
+  main = 0
